@@ -1,0 +1,33 @@
+[package]
+name = "solana_pumpfun_token_prices"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "AllenHark Pump Live — Real-time pump.fun + PumpSwap token price tracker via Yellowstone gRPC."
+repository = "https://github.com/AllenHark-Inc/PumpFun-PumpAmm-gRPC-price-tracker"
+readme = "README.md"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "signal"] }
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+borsh = { version = "1", features = ["derive"] }
+bs58 = "0.5"
+indexmap = "2"
+ratatui = "0.29"
+crossterm = { version = "0.28", features = ["event-stream"] }
+futures = "0.3"
+
+solana-sdk = "2"
+solana-client = "2"
+solana-program = "2"
+
+yellowstone-grpc-client = "5"
+yellowstone-grpc-proto = "5"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

@@ -1,0 +1,20 @@
+[grpc]
+endpoint   = "https://yellowstone-grpc.example.com:10000"
+x_token    = "YOUR_X_TOKEN"
+commitment = "processed"            # processed | confirmed | finalized
+
+[rpc]
+endpoint   = "https://api.mainnet-beta.solana.com"
+timeout_ms = 8000
+
+[tracker]
+lru_capacity = 200
+
+[display]
+max_rows   = 40
+refresh_ms = 250
+flash_ms   = 300
+
+[logging]
+file  = "tracker.log"
+level = "info"

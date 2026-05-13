@@ -1,0 +1,5 @@
+/target
+/config.toml
+/tracker.log
+.DS_Store
+CLAUDE.md
